@@ -16,7 +16,8 @@ plays its own animation, so nothing needs to be clicked or typed.
   presenter's script for the 30-slide deck, in plain Modern Standard Arabic, one section
   per slide with a suggested time.
 - **`نص-العرض-SMA-إماراتي.docx`** and **`.txt`** are the same script in Emirati
-  dialect: a short list of points to explain for each slide, with its time.
+  dialect, written as one connected text to read aloud, slide by slide,
+  with a time for each slide.
 - **`index.html`** is the shorter 16-slide deck described below.
 
 Both are single self-contained files that open offline.
